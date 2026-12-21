@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}Ekle - KodKutusu{% endblock %}
+
+{% block content %}
+<section class="page-shell">
+    <header class="page-header">
+        <p class="section-kicker">Yeni araç ekle</p>
+        <h1>Yeni İçerik Ekle</h1>
+    </header>
+    <form class="icerik-formu" id="icerik-formu" novalidate>
+        <div class="form-field">
+            <label for="baslik">Başlık <span aria-hidden="true">*</span></label>
+            <input type="text" id="baslik" name="baslik" maxlength="200" required>
+        </div>
+        <div class="form-field">
+            <label for="aciklama">Açıklama <span aria-hidden="true">*</span></label>
+            <textarea id="aciklama" name="aciklama" rows="4" required></textarea>
+        </div>
+        <div class="form-field">
+            <label for="bilgi">Bilgi</label>
+            <input type="text" id="bilgi" name="bilgi"
+                   placeholder="Kategori: ... · Kullanım alanı: ...">
+        </div>
+        <div class="form-field">
+            <label for="url">Web sitesi URL'si</label>
+            <input type="url" id="url" name="url"
+                   placeholder="https://example.com">
+        </div>
+        <button type="submit">Kaydet</button>
+    </form>
+    <p class="form-durum" id="form-durumu" aria-live="polite"></p>
+</section>
+{% endblock %}

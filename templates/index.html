@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}Ana Sayfa - KodKutusu{% endblock %}
+
+{% block content %}
+<section class="hero" aria-labelledby="hero-baslik">
+    <div class="hero-content">
+        <div>
+            <p class="hero-kicker">Kişisel geliştirici kütüphanesi</p>
+            <h1 class="hero-title" id="hero-baslik">KodKutusu</h1>
+            <p class="hero-description">
+                Yazılıma yeni başlayan üniversite öğrencileri için kişisel yazılım ve araç kütüphanesi.
+                KodKutusu, araçları kısa açıklamalar ve konuya özgü kullanım bilgileriyle tanıtır.
+            </p>
+            <div class="hero-actions">
+                <a class="cta-button" href="{{ url_for('icerikler_sayfasi') }}">İçerikleri Görüntüle</a>
+            </div>
+        </div>
+        <aside class="stat-box" aria-label="Kütüphanedeki içerik sayısı">
+            <strong class="stat-number">{{ icerik_sayisi }}</strong>
+            <span class="stat-label">Kütüphanedeki içerik</span>
+        </aside>
+    </div>
+</section>
+{% endblock %}

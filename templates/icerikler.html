@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}İçerikler - KodKutusu{% endblock %}
+
+{% block content %}
+<section class="page-shell">
+    <header class="page-header">
+        <p class="section-kicker">Araç kütüphanesi</p>
+        <h1>İçerikler</h1>
+        <p>Yazılım araçlarını başlıklarına göre filtreleyebilirsiniz.</p>
+    </header>
+
+    <div class="arama-alani">
+        <label for="arama">Başlığa göre ara</label>
+        <input class="arama-input" type="search" id="arama" name="arama" autocomplete="off">
+        <button class="temizle-button" type="button" id="temizle">Temizle</button>
+    </div>
+
+    <p class="sonuc-sayaci" id="sonuc-sayaci" aria-live="polite">Sonuç sayısı: 0</p>
+    <div id="kart-kapsayici" class="kart-kapsayici"></div>
+    <p class="bos-sonuc" id="bos-sonuc" hidden>Aramanızla eşleşen içerik bulunamadı.</p>
+</section>
+{% endblock %}
